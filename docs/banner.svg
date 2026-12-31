@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-label="VIBECODRR by JAS Studios">
+<defs>
+<radialGradient id="g"><stop stop-color="#114d30"/><stop offset="1" stop-color="#070f0c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="310" rx="28" fill="#070f0c"/>
+<ellipse cx="963" cy="158" rx="460" ry="280" fill="url(#g)"/>
+<g fill="none" stroke="#3eee93" opacity=".22"><path d="M650 300 Q800 320 935 172 T1200 107"/><path d="M650 297 Q800 317 935 175 T1200 111"/><path d="M650 294 Q800 314 935 178 T1200 115"/><path d="M650 291 Q800 311 935 181 T1200 119"/><path d="M650 288 Q800 308 935 184 T1200 123"/><path d="M650 285 Q800 305 935 187 T1200 127"/><path d="M650 282 Q800 302 935 190 T1200 131"/><path d="M650 279 Q800 299 935 193 T1200 135"/><path d="M650 276 Q800 296 935 196 T1200 139"/><path d="M650 273 Q800 293 935 199 T1200 143"/><path d="M650 270 Q800 290 935 202 T1200 147"/><path d="M650 267 Q800 287 935 205 T1200 151"/><path d="M650 264 Q800 284 935 208 T1200 155"/><path d="M650 261 Q800 281 935 211 T1200 159"/><path d="M650 258 Q800 278 935 214 T1200 163"/><path d="M650 255 Q800 275 935 217 T1200 167"/><path d="M650 252 Q800 272 935 220 T1200 171"/><path d="M650 249 Q800 269 935 223 T1200 175"/><path d="M650 246 Q800 266 935 226 T1200 179"/><path d="M650 243 Q800 263 935 229 T1200 183"/><path d="M650 240 Q800 260 935 232 T1200 187"/><path d="M650 237 Q800 257 935 235 T1200 191"/><path d="M650 234 Q800 254 935 238 T1200 195"/><path d="M650 231 Q800 251 935 241 T1200 199"/><path d="M650 228 Q800 248 935 244 T1200 203"/></g>
+<g transform="translate(845 62) scale(3.5)">
+ <path fill="#2ff391" d="M1 3H16L18.5 5 34 36 25 50Z"/>
+ <path fill="#03c968" d="m22 45 8.6-14.5L35 39 25 50Z"/>
+ <path fill="#039953" d="M25 50 40.7 23H53L38 48 36 50Z"/>
+ <path fill="#2ff391" d="M42 21 52.7 3H63L53.2 19.5 51 21Z"/>
+</g>
+<text x="66" y="66" font-size="18" letter-spacing="5" fill="#62eca2" font-family="monospace" font-weight="bold">JAS STUDIOS  /  COMMUNITY EDITION</text>
+<text x="60" y="178" font-family="Arial,sans-serif" font-size="99" letter-spacing="-4" fill="#f4faf5" font-weight="bold">VIBECOD<tspan fill="#58f59c">RR</tspan></text>
+<text x="66" y="250" font-size="50" font-style="italic" fill="#83f6b4" font-family="Georgia,serif">Vibe. Verify. Deploy.</text></svg>

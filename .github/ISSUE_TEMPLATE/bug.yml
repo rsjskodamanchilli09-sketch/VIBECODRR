@@ -1,0 +1,24 @@
+name: Report a VIBECODRR bug
+description: Share a minimal example that reproduces an incorrect finding or an app problem.
+body:
+  - type: markdown
+    attributes:
+      value: Please use fictional files. Remove private names, source code, credentials and personal information. Report sensitive concerns privately.
+  - type: input
+    id: setup
+    attributes:
+      label: Operating system, browser, Node version and VIBECODRR version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce with a small example
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

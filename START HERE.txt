@@ -1,0 +1,20 @@
+VIBECODRR 3.0.0   /   JAS Studios
+
+1. Use Extract All on the full ZIP. Keep all files together.
+2. Open the extracted folder and double-click Start VIBECODRR.cmd.
+3. Leave the black window open. If no browser opens, copy the URL from that window.
+4. Choose folder for a project with index.html or package.json, or use Select ZIP.
+5. Click Copy AI prompt beside any issue. For multiple issues, tick the boxes and
+   use Preview & edit. Remove private paths before sharing with your AI chat.
+6. Make changes in your editor, then click New inspection to check again.
+
+Already have Node.js 22.23.1? You are ready. No npm install or account is needed.
+A folder selection prompt may say Upload. File checks run in your own browser.
+Use Website URL only for public pages you have permission to review.
+
+If double-clicking the launcher is unavailable, open PowerShell inside this
+extracted folder and run the line below.
+
+node .\runtime\start.cjs
+
+Press Ctrl+C in the terminal to stop. For other help, open docs/INSTALLATION.md.
